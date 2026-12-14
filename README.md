@@ -1,2 +1,3 @@
-# mi-portafolio-ti
-Portafolio de proyectos de Ingeniería de Software - Gestión TI
+# Mi Portafolio TI
+
+Proyectos de mi carrera de Ingeniería de Software enfocada en Gestión TI.
